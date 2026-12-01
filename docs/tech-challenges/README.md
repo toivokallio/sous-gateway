@@ -32,4 +32,4 @@ Done since the first draft: CI run 43530484114 green on CRACI with Valkey; Codex
 >
 > **Process:** compose deploy -> LLM agent on the gateway's MCP tools -> per-model eval in CI. Kimi on Verda (CI run 43587725624, 48 buyer sentences we wrote, live Valio prices): 47/48 matched without correction, the best of three models in the run, 0 mandate violations auto-ordered, p50 9.9 s. Then a **red team on a Verda GPU** (1x RTX PRO 6000, vLLM, Qwen3-30B-A3B): 2,000 generated fi/en buyer requests through the real agent loop, 976/997 unsafe held or refused, 3 order-slicing misses found and being fixed, $6.79 of GPU time.
 >
-> Write-up: https://github.com/Zawaer/sous-gateway/blob/main/docs/VERDA.md · Repo: https://github.com/Zawaer/sous-gateway
+> Write-up: https://github.com/toivokallio/sous-gateway/blob/main/docs/VERDA.md · Repo: https://github.com/toivokallio/sous-gateway

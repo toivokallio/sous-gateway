@@ -21,4 +21,4 @@
 
 **Honest notes.** The first attempt, on an RTX PRO 6000 Blackwell (confidential-compute mode), produced garbage under vLLM 0.33 (every model), so the 2,000-request pass ran on Qwen and Gemma ran on an A100 later. GPU for the Gemma run: 1.12 h = $2.68.
 
-Code: https://github.com/Zawaer/sous-gateway · `scripts/redteam_gpu.sh` · [REDTEAM.md](../REDTEAM.md)
+Code: https://github.com/toivokallio/sous-gateway · `scripts/redteam_gpu.sh` · [REDTEAM.md](../REDTEAM.md)

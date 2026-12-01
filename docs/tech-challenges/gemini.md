@@ -18,4 +18,4 @@ Gemini never picks the product a line is bought from or the tier; the runtime bi
 
 **Why Gemini.** The Decisions API's calibrated yes/no lets code apply a fixed threshold, not parse text. Structured output honoured on every eval call (7/7 menus) in Finnish and English; 46/48 buyer sentences at $0.046 per request.
 
-Code: https://github.com/Zawaer/sous-gateway · [docs/GEMINI.md](../GEMINI.md) · [evals/recipe_results.md](../../evals/recipe_results.md)
+Code: https://github.com/toivokallio/sous-gateway · [docs/GEMINI.md](../GEMINI.md) · [evals/recipe_results.md](../../evals/recipe_results.md)

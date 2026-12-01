@@ -54,7 +54,7 @@ Trust between Valio Aimo and its customers, for AI purchasing agents: the custom
 
 ## Links
 - Demo: https://sous.saarikko.dev (staging fallback: https://staging.sous.saarikko.dev)
-- Source: https://github.com/Zawaer/sous-gateway (MIT)
+- Source: https://github.com/toivokallio/sous-gateway (MIT)
 - Pitch deck: [docs/pitch/deck.pdf](deck.pdf)
 - Judge handout: [docs/pitch/try-it.md](try-it.md)
 

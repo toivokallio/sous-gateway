@@ -18,4 +18,4 @@
 
 **Path to scale.** 20k kitchens ~ 50-100k orders/day: a few CPU instances + MariaDB. The model is the variable cost (~40k tokens/request). Measured: one GPU at $2.89/h did 29 agent requests/min (~$0.0017/request, ~30x below list-price APIs at steady load); bursty load stays on per-token Inference. Swap is one env var (`LLM_BASE_URL`). Gateway measured ([CAPACITY.md](../CAPACITY.md)): one 4-vCPU process ~23 req/s, ~3 orders/s; Valio's API budget binds first. Model changes re-run the same red team; safety does not depend on the model.
 
-Code: https://github.com/Zawaer/sous-gateway · [VERDA.md](../VERDA.md) · [REDTEAM.md](../REDTEAM.md)
+Code: https://github.com/toivokallio/sous-gateway · [VERDA.md](../VERDA.md) · [REDTEAM.md](../REDTEAM.md)

@@ -14,4 +14,4 @@ Codex QA's follow-up (board 22:29Z): re-issuing a mandate didn't take the order 
 
 **Not measured:** how much faster Codex made us; there is no baseline.
 
-Code: https://github.com/Zawaer/sous-gateway · [buyer/](../../buyer/) · board: the private development repo's issue #1
+Code: https://github.com/toivokallio/sous-gateway · [buyer/](../../buyer/) · board: the private development repo's issue #1
